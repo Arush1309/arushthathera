@@ -51,9 +51,8 @@ A movie search web application using HTML, CSS, JavaScript, and the TMDB API.
 - Develop real-world applications.
 
 ## 🤝 Connect With Me
-
-- GitHub: [Your GitHub Profile URL]
-- LinkedIn: [Your LinkedIn Profile URL]
+- LinkedIn: [https://www.linkedin.com/in/ arush-thathera]
+- Github: [https://github.com/Arush1309]
 
 ---
 
